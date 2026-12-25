@@ -1,5 +1,5 @@
 proxies:
-- name: 8|KR-🚀@VPNine1
+- name: 9|KR-🚀@VPNine1
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
   server: 52.79.200.27
@@ -8,7 +8,7 @@ proxies:
   tls: false
   type: hysteria2
 - client-fingerprint: random
-  name: 10|🇰🇷 韩国|@ripaojiedian
+  name: 11|🇰🇷 韩国|@ripaojiedian
   password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
   port: 36779
   server: 177.2.20.245
