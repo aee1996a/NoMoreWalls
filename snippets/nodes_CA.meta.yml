@@ -1,5 +1,5 @@
 proxies:
-- name: 12|CA_speednode_0001
+- name: 13|CA_speednode_0001
   port: 443
   server: 142.44.210.129
   skip-cert-verify: true
